@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>God dispensing Himself into man</title>
+<meta name="claude:search" content="A narrated, animated Bible teaching presentation on how God dispenses Himself into man's spirit. Viewers play, pause and step through scenes from incarnation to enthronement and dispensing, with captions and scripture references.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A narrated, animated Bible teaching on how God dispenses Himself into man’s spirit, with captions and scripture references.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="God dispensing Himself into man">
+<meta property="og:description" content="A narrated, animated Bible teaching on how God dispenses Himself into man’s spirit, with captions and scripture references.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23315d77'/%3E%3Ccircle cx='50' cy='50' r='22' fill='%23e4c34d'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;box-sizing:border-box;--bg:#fffef9;--ink:#1b2430;--blue:#315d77;--navy:#1f3645;--gold:#e4c34d;--red:#bb3733;--sky:#5dafc3;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#111a23;--ink:#eef1f4;--blue:#79abc8}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111a23;--ink:#eef1f4;--blue:#79abc8}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:16px}
+h1{font-size:1.5rem;margin:0 0 2px}h2{font-size:1.2rem;margin:12px 0 0}
+svg{width:100%;height:auto;display:block}
+svg text{fill:var(--ink);font-size:44px;text-anchor:middle}
+.s{opacity:0;transition:opacity .9s,transform 1.6s}.s.on{opacity:1}
+.s.dim{opacity:.35}
+.line{stroke:var(--blue);stroke-width:9;fill:none;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2s}
+.on .line{stroke-dashoffset:0}
+.drop{transform:translateY(-200px)}.drop.on{transform:none}
+.flow{opacity:0}.flow.on{opacity:1}
+.ring{transition:fill 2s}
+#cap{min-height:6.5em;max-width:75ch;margin:4px 0}
+#ref{font-size:.9rem;opacity:.75}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+button{font:inherit;padding:8px 18px;border:2px solid var(--blue);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
+#play{background:#315d77;color:#fff}
+#bar{height:5px;background:var(--blue);width:0;transition:width .5s}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>How God dispenses Himself into man</h1>
+<svg viewBox="0 0 2290 780" role="img" aria-label="Diagram from God through incarnation, crucifixion, resurrection and enthronement into man’s spirit">
+ <g class="s" id="god"><path d="M78 62H403A162 162 0 0 1 78 62Z" fill="#e4c34d"/><text x="240" y="160" style="fill:#1b2430;font-size:70px">GOD</text></g>
+ <g class="s" id="inc"><rect x="35" y="554" width="412" height="85" fill="#315d77"/><text x="240" y="705">Incarnation</text><path class="line" pathLength="1" d="M240 225V350" style="stroke:#e4c34d"/>
+  <g class="s drop" id="jesus" fill="#e4c34d"><circle cx="241" cy="397" r="17"/><rect x="210" y="413" width="62" height="95" rx="14"/><rect x="221" y="480" width="18" height="85" rx="9"/><rect x="243" y="480" width="18" height="85" rx="9"/></g></g>
+ <g class="s" id="liv"><path class="line" pathLength="1" d="M447 597H880"/><text x="660" y="673">Human Living</text></g>
+ <g class="s" id="cru"><path d="M889 322h42v73h73v43h-73v159h-42V438h-73v-43h73z" fill="#bb3733"/><text x="909" y="290">Crucifixion</text></g>
+ <g class="s" id="bur"><path class="line" pathLength="1" d="M920 592L1073 680"/><path d="M1084 743a141 141 0 0 1 282 0z" fill="#315d77"/><path d="M1115 743a110 110 0 0 1 220 0z" fill="#1f3645"/><text x="1225" y="725" style="fill:#fff">Burial</text></g>
+ <g class="s" id="res"><path class="line" pathLength="1" d="M1350 684L1757 253"/><text transform="translate(1505 460) rotate(-46)">Resurrection</text><text transform="translate(1590 535) rotate(-46)">Life-giving Spirit</text></g>
+ <g class="s" id="ent"><g fill="#e4c34d"><ellipse cx="1778" cy="148" rx="235" ry="90"/><circle cx="1710" cy="90" r="80"/><circle cx="1850" cy="105" r="65"/></g><text x="1778" y="160" style="fill:#1b2430">Enthronement</text></g>
+ <g class="s" id="man"><circle class="ring" id="body" cx="2131" cy="597" r="128" fill="#5dafc3"/><circle class="ring" id="soul" cx="2131" cy="597" r="85" fill="#81bbca"/><circle class="ring" id="spirit" cx="2131" cy="597" r="46" fill="#2b4250"/><text x="2131" y="765">Man</text>
+  <g class="s" id="parts" style="font-size:30px"><text x="2131" y="508" style="font-size:30px;fill:#10202b">body</text><text x="2131" y="549" style="font-size:30px;fill:#10202b">soul</text><text x="2131" y="607" style="font-size:30px;fill:#fff">spirit</text></g></g>
+ <g class="s" id="dis"><path class="line" pathLength="1" d="M1795 240L2098 560"/><text transform="translate(1970 370) rotate(46)">Dispensing</text>
+  <g class="flow" id="flow" fill="#e4c34d"><circle r="17"><animateMotion dur="2.4s" repeatCount="indefinite" path="M1795 240L2131 597"/></circle><circle r="12"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M1795 240L2131 597"/></circle></g></g>
+</svg>
+<div id="bar"></div>
+<h2 id="title"></h2>
+<p id="cap" aria-live="polite"></p>
+<div id="ref"></div>
+<nav><button id="prev">Back</button><button id="play">Play with voice</button><button id="next">Next</button><button id="mute">Voice on</button><span id="num"></span></nav>
+</main>
+<script>
+const S=[
+["God’s original intention","God created man in His image, as a vessel to receive Him and express Him. Man has three parts: a body to contact the physical world, a soul to think, feel and decide, and a spirit, the deepest part, to contact and contain God. God’s desire is to come into man’s spirit as life.","Genesis 1:26; 2:7; Zechariah 12:1; 1 Thessalonians 5:23",["god","man","parts"]],
+["Incarnation","To reach man, God first became a man. The Word became flesh. In Jesus Christ, God was brought into humanity.","John 1:1, 14",["inc","jesus"]],
+["Human living","For thirty-three and a half years, the Lord Jesus lived a genuine human life, expressing God in His humanity.","Philippians 2:7–8; Hebrews 4:15",["liv"]],
+["Crucifixion","On the cross, Christ died for our sins and dealt with everything that kept man from God. Like a grain of wheat falling into the ground, His death also opened the way for the divine life within Him to be released.","John 1:29; 12:24; 1 Peter 2:24",["cru"]],
+["Burial","He was buried, a testimony that His death was real and complete.","1 Corinthians 15:3–4",["bur"]],
+["Resurrection","On the third day He rose. In resurrection, Christ, the last Adam, became a life-giving Spirit, so that He could enter into us.","1 Corinthians 15:45; John 20:22",["res"]],
+["Enthronement","He ascended and was enthroned as Lord and Christ. From the throne, He poured out the Spirit.","Acts 2:33, 36",["ent"]],
+["Dispensing","Now, as the Spirit, God dispenses Himself into man. When we repent, believe in the Lord and call on His name, He enters our spirit and makes it alive. The two become one spirit.","Romans 8:16; 10:9–13; 1 Corinthians 6:17",["dis","flow"],1],
+["Spreading from the spirit","God’s dispensing does not stop in our spirit. He spreads into our soul, renewing our mind, emotion and will. He even gives life to our mortal body. As we pray, read His Word and walk by the Spirit, we are filled with Him.","Romans 8:6, 10–11; Ephesians 3:16–17",[],2],
+["The goal","This is God’s original intention: that man would be filled with Him, live by Him and express Him. Would you open to Him? You can simply say, Lord Jesus, I receive You. Come into my spirit.","John 4:24; Ephesians 3:19",[],2]];
+const $=id=>document.getElementById(id),synth=window.speechSynthesis;
+let i=0,playing=false,voice=true,run=0,timer,part=0;
+function draw(){
+ const shown=S.slice(0,i+1).flatMap(s=>s[3]);
+ document.querySelectorAll('.s,.flow').forEach(e=>e.classList.toggle('on',shown.includes(e.id)));
+ const g=S[i][4]||0;
+ $('spirit').style.fill=g?'#e4c34d':'#2b4250';
+ $('soul').style.fill=g>1?'#edd477':'#81bbca';
+ $('body').style.fill=g>1?'#f3e3a0':'#5dafc3';
+ $('parts').querySelectorAll('text')[2].style.fill=g?'#10202b':'#fff';
+ $('title').textContent=S[i][0];$('cap').textContent=S[i][1];$('ref').textContent=S[i][2];
+ $('num').textContent=(i+1)+' of '+S.length;$('bar').style.width=(i+1)*10+'%';
+}
+function halt(){run++;clearTimeout(timer);if(synth)synth.cancel()}
+function speak(){
+ halt();if(!playing)return;
+ const me=run,list=S[i][1].match(/[^.?]+[.?]/g);
+ if(part>=list.length){timer=setTimeout(()=>{if(i<S.length-1){i++;part=0;draw();speak()}else{playing=false;part=0;label()}},1200);return}
+ const text=list[part].trim(),est=1200+text.split(' ').length*420;
+ const done=()=>{if(me!==run)return;part++;speak()};
+ if(!voice||!synth){timer=setTimeout(done,est);return}
+ const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.95;
+ const v=synth.getVoices().find(v=>/en[-_]/.test(v.lang)&&/natural|google|samantha/i.test(v.name));if(v)u.voice=v;
+ u.onend=done;
+ u.onerror=()=>{if(me===run)timer=setTimeout(done,est)};
+ timer=setTimeout(done,est*2);
+ synth.speak(u);
+}
+function label(){$('play').textContent=playing?'Pause':'Play with voice'}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));part=0;draw();speak()}
+$('play').onclick=()=>{playing=!playing;if(playing&&i===S.length-1&&part===0){i=0;draw()}label();playing?speak():halt()};
+$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);
+$('mute').onclick=()=>{voice=!voice;$('mute').textContent=voice?'Voice on':'Voice off';speak()};
+draw();
+</script>
+</body>
+</html>
