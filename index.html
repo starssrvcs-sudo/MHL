@@ -92,7 +92,7 @@ function speak(){
  const done=()=>{if(me!==run)return;part++;speak()};
  if(!voice||!synth){timer=setTimeout(done,est);return}
  const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.95;
- const v=synth.getVoices().find(v=>/en[-_]/.test(v.lang)&&/natural|google|samantha/i.test(v.name));if(v)u.voice=v;
+ const v=synth.getVoices().find(v=>/en[-_]/.test(v.lang)&&/natural|google|david/i.test(v.name));if(v)u.voice=v;
  u.onend=done;
  u.onerror=()=>{if(me===run)timer=setTimeout(done,est)};
  timer=setTimeout(done,est*2);
